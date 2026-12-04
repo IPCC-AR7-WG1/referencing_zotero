@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <style xmlns="http://purl.org/net/xbiblio/csl" class="in-text" version="1.0" demote-non-dropping-particle="never" page-range-format="expanded">
   <info>
-    <title>Intergovernmental Panel on Climate Change v6</title>
+    <title>Intergovernmental Panel on Climate Change v7</title>
     <title-short>IPCC</title-short>
     <id>http://www.zotero.org/styles/intergovernmental-panel-on-climate-change</id>
     <link href="http://www.zotero.org/styles/intergovernmental-panel-on-climate-change" rel="self"/>
@@ -2087,7 +2087,7 @@
       <text variable="locator"/>
     </group>
   </macro>
-  <citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" disambiguate-add-names="false" disambiguate-add-givenname="true" cite-group-delimiter=", " collapse="year" year-suffix-delimiter=", " givenname-disambiguation-rule="all-names">
+  <citation et-al-min="3" et-al-use-first="1" disambiguate-add-year-suffix="true" disambiguate-add-names="false" disambiguate-add-givenname="true" cite-group-delimiter=", " collapse="year" year-suffix-delimiter=", " givenname-disambiguation-rule="primary-name">
     <sort>
       <key macro="date-sort" sort="ascending"/>
       <key macro="author-sort" names-min="1" names-use-first="1"/>
